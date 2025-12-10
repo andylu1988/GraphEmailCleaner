@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.spec
+Releases/
+
+# Config and Logs
+*.log
+config.json
+Reports/
+
+# Virtual Env
+venv/
+env/
